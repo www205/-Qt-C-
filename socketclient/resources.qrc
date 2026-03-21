@@ -1,0 +1,11 @@
+<!DOCTYPE RCC>
+<RCC version="1.0">
+    <!--
+        ca.crt 由 generate_certs.bat 自动复制到此目录。
+        编译后 CA 证书会嵌入到客户端可执行文件中，
+        无需随程序附带额外文件，且客户端只信任这一个 CA。
+    -->
+    <qresource prefix="/certs">
+        <file>certs/ca.crt</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,27 @@
+# 编译输出目录
+build/
+*/build/
+
+# Qt Creator 用户配置（机器相关，不应共享）
+*.user
+*.user.*
+
+# CMake 缓存
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# 证书私钥（绝对不能提交到仓库）
+certs/ca.key
+certs/server.key
+certs/*.csr
+certs/*.srl
+certs/*.ext
+
+# 数据库文件（运行时生成）
+*.db
+
+# Windows 系统文件
+Thumbs.db
+desktop.ini
